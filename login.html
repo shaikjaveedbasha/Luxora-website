@@ -21,7 +21,7 @@
 <body>
     <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top ">
   <div class="container-fluid ">
-      <a class="navbar-brand text-success" href="#"><strong>Luxora</strong></a>
+      <a class="navbar-brand" style="color: #000"  href="#"><strong>Luxora</strong></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -88,8 +88,8 @@
       </ul>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-         <a href="signin.html"><button class="btn btn-outline-success" type="">SignIn</button></a>
-       <a href="login.html"><button class="btn btn-outline-success" type="">login</button></a>
+         <a href="signin.html" class="btn btn-outline-success m-0">SignIn</a>
+          <a href="login.html" class="btn btn-outline-success m-0">Login</a>
       </form> 
     </div>
     </div>
@@ -97,9 +97,9 @@
   </div>
 </nav>
     <section class="container  p-5">
-        <div class="col-lg-6 shadow p-5 mx-auto">
-            <h2>Book Your Order Here..!</h2>
-            <form name="contact" action="submit.html" onsubmit="return check()">
+        <div class="col-lg-6 shadow p-5 mx-auto text-center">
+            <h2>Login Here..!</h2>
+            <form name="contact" action="loginsubmit.html" onsubmit="return check()">
                     <input type="text" name="username" placeholder="Enter Name" class="form-control mb-3" />
                     <p id="nameError"></p>
 
@@ -118,12 +118,7 @@
                     <p id="mobileError"></p>
                     <input type="text" name="email" placeholder="Email Address" class="form-control mb-3 " />
                     <p id="emailError"></p>
-                      
-                   <input type="text" name="Bank" placeholder="Bank A/c Number" class="form-control mb-3" />
-
-                   <input type="text" name="Char" placeholder="Delivery Address" class="form-control mb-3" />
-
-                   <input type="text" name="Number" placeholder="Pin Code" class="form-control mb-3" />
+    
 
                     <input class="btn btn-success w-100" type="submit"  class="form-control mb-3" />
                     
